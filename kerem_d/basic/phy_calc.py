@@ -17,3 +17,17 @@ for date in dates:
 
 
 print (f"total commision is {sum}$")
+
+
+
+dates = ["2023-01-01", "2023-01-02", "2023-12-03", "2023-01-25", "2023-02-03", "2023-01-22"]
+def salary():
+    c = 0
+    for date in dates:
+        if "01" in date[5:7]:
+            print("1$ added")
+            c=c+1
+        else:
+            print("0$ added")
+    print(c)
+salary()

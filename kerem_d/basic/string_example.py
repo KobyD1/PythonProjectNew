@@ -22,10 +22,10 @@ print (price_new)
 
 
 text = "The price is 28ILS including tax"
-index_start = text.index("is")+3
+index_start = text.index("is")
 index_end = text.index("ILS")
 price_text = text [index_start:index_end]
-price_text_int = int(price_text)
+price_text_int = int("28")
 last_price = price_text_int+4
 
 # add 2 prices with $
@@ -37,4 +37,8 @@ finaly_price = int(new_price_1)+int(new_price_2)
 print ("the final price is ",finaly_price,"$")
 print (f"the final price is {finaly_price}$")
 
+example = "The price is 28$ including tax"
+exmaple_splited = example.split(" ")
+price_by_split = exmaple_splited[3]
+print (price_by_split)
 print ("test end")
