@@ -2,8 +2,13 @@ def num_parser(num):
     print (f"analyze for {num}")
     if num.isnumeric():
         num_as_int = int(num)
-        if num <0 : num_as_int = num * -1
+
         print (f"num_as_int: {num_as_int}")
+        return num_as_int
+
+    elif "-" in num:
+        num= num.replace("-","")
+        num_as_int = int(num)
         return num_as_int
     else:
         num_as_float = float(num)
