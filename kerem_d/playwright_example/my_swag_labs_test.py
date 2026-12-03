@@ -12,6 +12,12 @@ with sync_playwright() as p:
     login_button = page.locator("[name='login-button']")
     login_button.click()
 
-    print (f"Page URL: {page.url}")
+    current_url = page.url
+    if current_url == "https://www.saucedemo.com/inventory.html":
+        print("Login successful")
+    else:
+        print("Login failed")
+
+    print (f"Page URL: {current_url}")
 
     browser.close()
