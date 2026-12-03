@@ -1,5 +1,6 @@
 import math
 import random
+import time
 
 from playwright.sync_api import sync_playwright, expect
 
@@ -23,9 +24,11 @@ with sync_playwright() as p:
 
     continue_button = page.get_by_text("Continue")
     continue_button.click()
+    time.sleep(3)
+    exp_text = "Your Account Has Been Created"
+    success_message = page.locator("[id='content']").inner_text()
 
-    exp_text = "https://ecommerce-playground.lambdatest.io/?route=account/success&language=en-gb&customer_token"
-    assert exp_text in page.url  , "Registration failed"
+    assert exp_text in success_message  , f"Registration failed act ={page.url} "
 
 
 
