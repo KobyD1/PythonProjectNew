@@ -15,8 +15,12 @@ with sync_playwright() as p:
     current_url = page.url
     select_dropdown = page.locator("[class='product_sort_container']")
     select_dropdown.select_option("Price (low to high)")
-    select_dropdown.select_option(index=1)
+    select_dropdown.select_option(index=2)
+    prices =page.query_selector_all("[class='inventory_item_price']")
 
+    for price in prices:
+        text = price.inner_text()
+        print (text)
 
     browser.close()
 
