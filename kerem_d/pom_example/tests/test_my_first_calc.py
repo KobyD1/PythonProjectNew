@@ -1,9 +1,18 @@
 import unittest
 
 
-class myFirstPytest(unittest.TestCase):
+class testMyFirstCalc(unittest.TestCase):
 
 
+
+
+
+
+    def test_diff(self):
+
+        summery = 5-2
+
+        assert summery==3,"our code did not suport diff "
 
 
     def test_summery(self):
