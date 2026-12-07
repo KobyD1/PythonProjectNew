@@ -14,3 +14,7 @@ class LoginPage:
 
         login_button = self.page.get_by_text("Login")
         login_button.click()
+
+    def get_header(self):
+        page_header_text  = self.page.locator("[class='login_logo']").inner_text()
+        return page_header_text
