@@ -8,9 +8,9 @@ class LoginPage:
         print (f"login with user {user} and password {password}")
         user = self.page.locator("[name='user-name']")
 
-        user.fill("standard_user")
+        user.fill(user)
         password = self.page.locator("[id='password']")
-        password.fill("secret_sauce")
+        password.fill(password)
 
         login_button = self.page.get_by_text("Login")
         login_button.click()
