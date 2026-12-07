@@ -4,7 +4,7 @@ from kerem_d.pom_example.pages.login_page import LoginPage
 class TestLogin():
 
 
-    def test_swaglabs_main(self,setup_playwright):
+    def test_swaglabs_correct_parameters(self,setup_playwright):
         page = setup_playwright
         page.goto("https://www.saucedemo.com/")
         login_page = LoginPage(page)
