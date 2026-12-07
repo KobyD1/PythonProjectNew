@@ -22,10 +22,12 @@ class TestLogin():
 
     def test_prices(self,setup_playwright):
         page = setup_playwright
+        page.goto("https://www.saucedemo.com/")
+
         login_page = LoginPage(page)
         product_page = ProductPage(page)
         login_page.login_with_user_and_password("standard_user", "secret_sauce")
-
+        product_page.verify_prices_content()
 
 
 
