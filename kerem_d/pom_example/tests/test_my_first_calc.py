@@ -4,8 +4,9 @@ import unittest
 class testMyFirstCalc(unittest.TestCase):
 
 
-
-
+#rules
+# 1. the name of the file must start with the word test
+# 2. each test must start with test
 
 
     def test_diff(self):
