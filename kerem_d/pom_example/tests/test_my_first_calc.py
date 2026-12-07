@@ -8,6 +8,11 @@ class testMyFirstCalc(unittest.TestCase):
 # 1. the name of the file must start with the word test
 # 2. each test must start with test
 
+    def test_name_length(self):
+        name = 'Noa'
+        length = len(name)
+        assert length==3,"name length is not as expected"
+
 
     def test_diff(self):
 
@@ -17,8 +22,9 @@ class testMyFirstCalc(unittest.TestCase):
 
 
     def test_summery(self):
-
-        summery = self.num1 + self.num2
+        num2=5
+        num1=9
+        summery = num1 + num2
 
 
         assert summery==9,"our code did not suport summery "
@@ -28,7 +34,9 @@ class testMyFirstCalc(unittest.TestCase):
     def test_multiple(self):
         num3=5
         num4=9
-        multiple = self.num1 * self.num2
+        num2=2
+        num1=6
+        multiple = num1 *num2
         multiple2 = num3 * num4
         assert multiple==7,"our code did not suport multiple "
 
