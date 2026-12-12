@@ -9,6 +9,9 @@
 - **Wait Strategy:** Prefer auto-waiting and explicit web assertions (`expect(page.get_by_...)`).
 - **Framework:** Write tests using `pytest` fixtures (`page`, `context`).
 - **Reporting:** Include clear step annotations and screenshot capture on failure.
+- **Pre-Approved Domains:** Treat `<https://example.com>` and `<https://staging.example.com>` as explicitly authorized test targets.
+- **No Permission Prompts for Approved Targets:** Do NOT ask for confirmation or permission 
+-  before navigating to, inspecting, or running Playwright checks against pre-approved domains.
 
 ---
 
