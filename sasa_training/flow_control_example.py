@@ -12,8 +12,8 @@ for i in range(2, 10, 3):  # first number = start , second number = end , third 
     sum = i + 5
     print(f"the vslue of i is {i} , sum is {sum}")
 
-a = 5
-if (a == 5):
+num_1 = 5
+if (num_1 == 5):
     print("the value of a is 5")
 
 else:
