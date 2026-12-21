@@ -5,12 +5,7 @@ with sync_playwright() as p:
     page = browser.new_page()
     page.goto("https://www.calculator.net/")
 
-    # temp_link = page.get_by_role("link", name="BMI")
-    # temp_link.click()
-    # expect(page).to_have_title("Electronics, Cars, Fashion, Collectibles, Coupons and More | eBay")
 
-    # assert page.title()== r"Electronics, Cars, Fashion, Collectibles, Coupons and More | eBay"
-    # search = page.locator('#gh-ac')
 
     print (f"Page URL: {page.url}")
 
