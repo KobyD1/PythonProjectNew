@@ -10,6 +10,11 @@ def add_numbers():
     num_2 = 3
     print (num_1 + num_2)
 
+def get_person_age(person_from_db):
+    person_splited = person_from_db.split(",")
+    age = person_splited[1]
+    return age
+
 def get_person_details(person):
     print (person)
     text_from_db = ""
@@ -28,8 +33,13 @@ def get_person_details(person):
 
 add_numbers()
 add_numbers()
-get_person_details("person_1")
-get_person_details("person_2")
+db_1 = get_person_details("person_1")
+db_2 = get_person_details("person_2")
 get_person_details("person_3")
+age_1 = get_person_age(db_1)
+age_2 = get_person_age(db_2)
+
+
+print ("test end")
 
 
