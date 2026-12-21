@@ -5,8 +5,8 @@ with sync_playwright() as p:
     page = browser.new_page()
     page.goto("https://www.calculator.net/")
 
-
-
     print (f"Page URL: {page.url}")
+
+
 
     browser.close()
