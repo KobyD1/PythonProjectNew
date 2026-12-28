@@ -19,7 +19,9 @@ with sync_playwright() as p:
     pass_element.clear()
     pass_element.fill("secret_sauce")
     page.get_by_text("Login").click()
-    expect (page).to_have_url("https://www.saucedemo.com/inventory.html")
+    expect (pass_element).not_to_be_visible()  # by ellement
+
+    expect (page).to_have_url("https://www.saucedemo.com/inventory.html")  # by page
     product_url = page.url
     print (f"Product URL: {product_url}")
     # drop_down_element = page.locator("[class='product_sort_container']")
