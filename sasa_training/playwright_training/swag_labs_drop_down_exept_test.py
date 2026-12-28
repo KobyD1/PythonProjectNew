@@ -24,12 +24,10 @@ with sync_playwright() as p:
     expect (page).to_have_url("https://www.saucedemo.com/inventory.html")  # by page
     product_url = page.url
     print (f"Product URL: {product_url}")
-    # drop_down_element = page.locator("[class='product_sort_container']")
     select_drop_down = page.locator("[class='product_sort_container']")
     select_drop_down.select_option("Price (low to high)")
     select_drop_down.select_option(index=2)
-    # drop_down_select = drop_down_element.select()
-    # drop_down_element.select_by_value(index=2)
+
 
     print ("test end")
 
