@@ -1,3 +1,5 @@
+import time
+
 from playwright.sync_api import sync_playwright, expect
 from selenium.webdriver.common.by import By
 
@@ -17,10 +19,14 @@ with sync_playwright() as p:
     pass_element.clear()
     pass_element.fill("secret_sauce")
     page.get_by_text("Login").click()
-
+    time.sleep(3)
     product_url = page.url
     print (f"Product URL: {product_url}")
+    prices = page.query_selector_all("[class='inventory_item_price']")
+    for price in prices :
+        price_text = price.inner_text()
 
+        print (f"Price text: {price_text}")
     assert product_url == "https://www.saucedemo.com/inventory.html" , "Page URL is not as expected after login "
 
     print ("test end")
