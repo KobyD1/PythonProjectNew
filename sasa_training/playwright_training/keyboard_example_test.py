@@ -9,8 +9,13 @@ with sync_playwright() as p:
     search_button.click()
     search_menu = page.get_by_placeholder("Search AdvantageOnlineShopping.com")
     search_menu.click()
+    search_menu.clear()
     search_menu.type("Speaker")
     page.keyboard.press("Enter")
+# more examples for keyboard actions
+    # page.keyboard.press("ArrowDown")
+    # page.keyboard.press("Tab")
+
     print (f"Page URL: {page.url}")
 
 
