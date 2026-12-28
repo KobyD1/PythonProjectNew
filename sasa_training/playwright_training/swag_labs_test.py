@@ -21,7 +21,7 @@ with sync_playwright() as p:
     product_url = page.url
     print (f"Product URL: {product_url}")
 
-    assert product_url == "https://www.saucedemo.com/inventory.htmll" , "Page URL is not as expected after login "
+    assert product_url == "https://www.saucedemo.com/inventory.html" , "Page URL is not as expected after login "
 
     print ("test end")
 
