@@ -8,7 +8,7 @@ with sync_playwright() as p:
     length_button.click()
     act_url = page.url
 
-    assert act_url == 'https://www.metric-conversions.org/length-conversion.htm',"Page URL is not as expected aflter click on Length button "
+    assert act_url  == 'https://www.metric-conversions.org/length-conversion.htm',"Page URL is not as expected aflter click on Length button "
 
     print (f"Page URL: {page.url}")
 

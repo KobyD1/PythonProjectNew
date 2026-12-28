@@ -22,7 +22,8 @@ with sync_playwright() as p:
     time.sleep(3)
     product_url = page.url
     print (f"Product URL: {product_url}")
-    prices = page.query_selector_all("[class='inventory_item_price']")
+    prices = page.query_selector_all("[class='inventory_item_price']")  # example for working with same elements with the same attibute
+
     for price in prices :
         price_text = price.inner_text()
 
